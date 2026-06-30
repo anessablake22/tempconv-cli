@@ -1,0 +1,6 @@
+[project]
+name = "tempconv-cli"
+version = "0.1.0"
+description = "Temperature conversion CLI with SQLite history"
+authors = [{ name = "Natalia Sokol" }]
+requires-python = ">=3.10"
